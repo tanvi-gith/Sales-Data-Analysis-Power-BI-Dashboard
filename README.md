@@ -39,5 +39,5 @@ A star schema data model was designed to enable efficient querying and reporting
 3. Explore dashboard visuals
 
 ## 📸 Dashboard Preview
+<img width="1321" height="739" alt="image" src="https://github.com/user-attachments/assets/5c40a56d-c334-4112-9d49-fbea80389d34" />
 
-(Add your screenshot here)
